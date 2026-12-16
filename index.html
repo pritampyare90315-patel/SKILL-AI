@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171b35">
+<meta name="description" content="Skill AI — creative tools and digital design services.">
+<title>Skill AI | Create • Learn • Grow</title>
+<style>
+:root{--navy:#171b35;--purple:#674de0;--teal:#19aaa5;--bg:#f5f6fb;--ink:#172033;--muted:#667085;--line:#e5e7ef;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;line-height:1.55}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:900;font-size:1.2rem;color:var(--purple);letter-spacing:.02em}.logo span{color:var(--teal)}
+nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#4b5565;text-decoration:none;font-size:.92rem;font-weight:650}
+main{max-width:1100px;margin:auto;padding:0 20px}.hero{margin:26px 0 12px;padding:clamp(28px,6vw,64px);border-radius:26px;color:white;background:radial-gradient(circle at 90% 10%,#8977ff 0,transparent 34%),linear-gradient(130deg,#171b35,#6048d8)}
+.kicker{color:#d5ceff;font-weight:850;font-size:.78rem;letter-spacing:.13em}.hero h1{font-size:clamp(2.4rem,7vw,4.7rem);line-height:1.02;letter-spacing:-.045em;margin:14px 0}.hero p{color:#ebe8ff;max-width:650px;font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:11px;padding:11px 16px;background:var(--purple);color:white;font-weight:800;text-decoration:none;cursor:pointer;font-size:.96rem}
+.btn.light{background:white;color:#4932bd}.btn.outline{background:white;border:1px solid var(--line);color:var(--ink)}.btn:focus,input:focus,select:focus,textarea:focus{outline:3px solid #b9adff;outline-offset:2px}
+section{padding:34px 0;scroll-margin-top:76px}.eyebrow{color:var(--purple);font-size:.76rem;font-weight:850;letter-spacing:.12em;text-transform:uppercase}h2{font-size:clamp(1.65rem,4vw,2.2rem);letter-spacing:-.03em;margin:4px 0 8px}.intro{color:var(--muted);margin:0 0 18px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:19px;box-shadow:0 8px 24px #17203308}.card h3{margin:5px 0}.muted{color:var(--muted)}.service-icon{font-size:1.7rem}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tool{background:white;border:1px solid var(--line);border-radius:19px;padding:20px;min-width:0}.tool h3{margin:0 0 5px}.tool p{margin:0 0 14px;color:var(--muted);font-size:.92rem}
+label{display:block;font-size:.9rem;font-weight:750;margin:12px 0 5px}input,select,textarea{width:100%;border:1px solid #d8dbe6;border-radius:10px;padding:11px 12px;background:white;color:var(--ink);font:inherit}textarea{min-height:92px;resize:vertical}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}
+.output{margin-top:13px;background:#f2f0ff;border:1px solid #e2dcff;padding:13px;border-radius:12px;white-space:pre-wrap;min-height:48px;color:#30265f}
+.canvas-wrap{background:#eef0f8;border-radius:14px;padding:12px;margin-top:14px;display:flex;justify-content:center}
+canvas{width:min(100%,340px);height:auto;aspect-ratio:1/1;background:white;border-radius:8px;box-shadow:0 5px 20px #1112}
+.notice{background:#fff8e8;border:1px solid #f0d9a6;color:#684c18;border-radius:14px;padding:16px;margin:20px 0}
+.demo{color:white;min-height:145px;display:flex;flex-direction:column;justify-content:space-between;border:0}.demo:nth-child(1){background:linear-gradient(135deg,#241b50,#7559ee)}.demo:nth-child(2){background:linear-gradient(135deg,#075b66,#20b8b2)}.demo:nth-child(3){background:linear-gradient(135deg,#733d20,#f19a48)}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:25px 20px;color:var(--muted);font-size:.9rem;text-align:center}
+.small{font-size:.82rem;color:var(--muted)}.status{font-size:.85rem;color:#137a56;font-weight:700;min-height:1.3em}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.tool-grid{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr}.hero{margin-top:16px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">✦ SKILL <span>AI</span></div><nav><a href="#services">Services</a><a href="#tools">Free Tools</a><a href="#portfolio">Samples</a><a href="#start">Start</a></nav></div></header>
+<main>
+<section class="hero">
+<div class="kicker">AI + HUMAN CREATIVITY</div>
+<h1>Learn. Create.<br><span style="color:#d5ceff">Build your future.</span></h1>
+<p>Creative services aur beginner-friendly tools — posters, captions aur digital ideas ek hi jagah. AI ko assistant banao; final quality tum check karo.</p>
+<a class="btn light" href="#tools">Try free tools</a> <a class="btn" href="#services">Explore services</a>
+</section>
+
+<section id="services"><div class="eyebrow">What Skill AI offers</div><h2>Creative services</h2><p class="intro">Yeh services portfolio ke roop mein dikhayi gayi hain. Kaam lene se pehle skills practice karo aur parent/guardian ko involve karo.</p>
+<div class="grid">
+<article class="card"><div class="service-icon">🎨</div><h3>Poster & Flyer Design</h3><p class="muted">Events, tuition notices aur local promotions ke liye designs.</p></article>
+<article class="card"><div class="service-icon">▶️</div><h3>Video Thumbnails</h3><p class="muted">YouTube aur educational content ke liye thumbnail concepts.</p></article>
+<article class="card"><div class="service-icon">✍️</div><h3>Content Writing</h3><p class="muted">Captions, short descriptions aur content calendars.</p></article>
+<article class="card"><div class="service-icon">📊</div><h3>Presentation Design</h3><p class="muted">Simple, clear presentation layouts.</p></article>
+<article class="card"><div class="service-icon">🌐</div><h3>Basic Websites</h3><p class="muted">Static portfolio aur landing-page design.</p></article>
+<article class="card"><div class="service-icon">💡</div><h3>Creative Brainstorming</h3><p class="muted">Names, campaign ideas aur planning support.</p></article>
+</div></section>
+
+<section id="tools"><div class="eyebrow">Try it yourself</div><h2>Free creative tools</h2><p class="intro">Ye tools tumhare browser mein chalte hain. Inmein kisi paid API ya login ki zarurat nahi. Caption tool ready-made ideas ko customize karta hai; yeh live AI model nahi hai.</p>
+<div class="tool-grid">
+<div class="tool">
+<h3>✍️ Caption & Idea Helper</h3><p>Topic aur style select karke caption idea banao.</p>
+<label for="topic">Post ka topic</label><input id="topic" maxlength="70" placeholder="Jaise: study tips, bakery offer, fitness class">
+<label for="tone">Style</label><select id="tone"><option value="friendly">Friendly</option><option value="professional">Professional</option><option value="energetic">Energetic</option></select>
+<div class="actions"><button class="btn" id="makeCaption">Create caption</button><button class="btn outline" id="copyCaption">Copy</button></div>
+<div class="output" id="captionOutput" aria-live="polite">Tumhara caption yahan dikhega.</div><div class="status" id="copyStatus"></div>
+</div>
+<div class="tool">
+<h3>🎨 Simple Poster Maker</h3><p>Apna text likho, colour chuno aur poster image save karo.</p>
+<label for="posterTitle">Main heading</label><input id="posterTitle" maxlength="42" value="LEARN. CREATE. GROW.">
+<label for="posterSub">Chhota message</label><input id="posterSub" maxlength="90" value="Build your skills with Skill AI">
+<label for="posterColor">Background theme</label><select id="posterColor"><option value="purple">Purple</option><option value="teal">Teal</option><option value="orange">Orange</option></select>
+<div class="canvas-wrap"><canvas id="posterCanvas" width="700" height="700" aria-label="Poster preview"></canvas></div>
+<div class="actions"><button class="btn" id="updatePoster">Update preview</button><button class="btn outline" id="downloadPoster">Download poster</button></div>
+<div class="status" id="posterStatus" aria-live="polite"></div>
+</div>
+</div>
+</section>
+
+<section id="portfolio"><div class="eyebrow">Practice portfolio</div><h2>Sample concepts</h2><p class="intro">Yeh demo concepts hain, real client work nahi. Apne original projects se replace karna.</p>
+<div class="grid">
+<div class="card demo"><small>DEMO POSTER · 01</small><h2>LEARN.<br>GROW.<br>SHINE.</h2><small>Weekend learning club</small></div>
+<div class="card demo"><small>DEMO SOCIAL POST · 02</small><h2>Small steps.<br>Big progress.</h2><small>Study motivation</small></div>
+<div class="card demo"><small>DEMO THUMBNAIL · 03</small><h2>5 SMART<br>STUDY TIPS</h2><small>Educational video idea</small></div>
+</div></section>
+
+<section id="start"><div class="eyebrow">Build safely</div><h2>How to get started</h2><div class="grid">
+<div class="card"><h3>1. Learn</h3><p class="muted">Canva, writing aur design basics ki practice karo.</p></div>
+<div class="card"><h3>2. Create</h3><p class="muted">5–8 original samples ka portfolio banao.</p></div>
+<div class="card"><h3>3. Improve</h3><p class="muted">Feedback se designs improve karo; client work se pehle scope aur deadline clear rakho.</p></div>
+</div>
+<div class="notice"><b>Important:</b> Yeh website abhi frontend-only hai. Caption helper template-based hai, real AI API se connected nahi. Ismein customer accounts, online orders, payments ya database nahi hai. In features ke liye secure backend aur privacy setup alag se banana hoga. Agar tum 18 se kam ho, public contact details mat daalo; paid work, payments aur client communication mein parent/guardian ko shamil karo. Kisi ko OTP, password ya registration fee mat do.</div>
+</section>
+</main>
+<footer>© 2026 Skill AI · Learn. Create. Build your future.</footer>
+<script>
+const $=id=>document.getElementById(id);
+function makeCaption(){
+ const topic=$('topic').value.trim();
+ if(!topic){$('captionOutput').textContent='Pehle post ka topic likho.';return;}
+ const tone=$('tone').value;
+ const starts={friendly:'Chhoti shuruaat, bada badlav! 😊',professional:'Aapke liye ek naya update:',energetic:'Ready ho kuch naya karne ke liye? 🚀'};
+ const ends={friendly:'Aapka kya opinion hai? Comment mein batayein. 💬',professional:' अधिक जानकारी ke liye post ko save karein.',energetic:'Isse apne dost ke saath share karo! 🔥'};
+ $('captionOutput').textContent=starts[tone]+'\n\n'+topic+' ke saath apna agla step shuru karein. Useful tips aur naye ideas ke liye jude rahiye.\n\n'+ends[tone]+'\n\n#SkillAI #CreativeIdeas #LearnAndGrow';
+}
+$('makeCaption').addEventListener('click',makeCaption);
+$('copyCaption').addEventListener('click',async()=>{
+ const t=$('captionOutput').textContent;
+ try{await navigator.clipboard.writeText(t);$('copyStatus').textContent='Caption copied!';}
+ catch(e){$('copyStatus').textContent='Copy support nahi mila. Text ko long-press karke copy karo.';}
+});
+function drawPoster(){
+ const c=$('posterCanvas'),ctx=c.getContext('2d'),theme=$('posterColor').value;
+ const colors={purple:['#211b49','#7358ed'],teal:['#075b66','#20b8b2'],orange:['#733d20','#f19a48']}[theme];
+ const g=ctx.createLinearGradient(0,0,700,700);g.addColorStop(0,colors[0]);g.addColorStop(1,colors[1]);
+ ctx.fillStyle=g;ctx.fillRect(0,0,700,700);
+ ctx.fillStyle='#d9d1ff';ctx.font='bold 25px Arial';ctx.fillText('✦ SKILL AI',54,75);
+ ctx.fillStyle='#ffffff';ctx.font='bold 62px Arial';
+ const words=$('posterTitle').value.trim()||'YOUR TITLE';
+ const lines=[];let line='';
+ words.split(/\s+/).forEach(w=>{let test=line?line+' '+w:w;if(ctx.measureText(test).width>585&&line){lines.push(line);line=w}else line=test});if(line)lines.push(line);
+ lines.slice(0,4).forEach((l,i)=>ctx.fillText(l,54,285+i*76));
+ ctx.fillStyle='#eeeaff';ctx.font='30px Arial';
+ const sub=$('posterSub').value.trim();const subWords=sub.split(/\s+/);let sl='',sy=585;
+ subWords.forEach(w=>{let test=sl?sl+' '+w:w;if(ctx.measureText(test).width>585&&sl){ctx.fillText(sl,54,sy);sy+=40;sl=w}else sl=test});if(sl)ctx.fillText(sl,54,sy);
+ ctx.fillStyle='#ffffff99';ctx.font='18px Arial';ctx.fillText('LEARN  •  CREATE  •  GROW',54,660);
+}
+$('updatePoster').addEventListener('click',()=>{drawPoster();$('posterStatus').textContent='Preview updated.';});
+$('downloadPoster').addEventListener('click',()=>{
+ drawPoster();const a=document.createElement('a');a.download='skill-ai-poster.png';a.href=$('posterCanvas').toDataURL('image/png');a.click();$('posterStatus').textContent='Poster download shuru ho gaya.';
+});
+drawPoster();
+</script>
+</body></html>
