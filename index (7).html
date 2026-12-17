@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20">
+<title>SKILL AI — Learn. Create. Build.</title>
+<style>
+:root{--bg:#090d20;--panel:#111936;--panel2:#172247;--text:#f4f6ff;--muted:#aab5d5;--blue:#57b7ff;--purple:#9b7cff;--line:rgba(255,255,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#25205b 0,transparent 32%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,13,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;letter-spacing:.5px}
+.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--purple));display:grid;place-items:center;box-shadow:0 8px 28px #705dff55}
+.logo svg{width:27px;height:27px}.links{display:flex;gap:22px;color:var(--muted);font-size:.94rem}.links a:hover{color:white}
+.hero{padding:76px 0 58px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:40px}
+.eyebrow{display:inline-block;padding:6px 12px;border:1px solid #766bff88;border-radius:99px;color:#c8c0ff;background:#766bff18;font-size:.82rem}
+h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1.04;margin:18px 0}h1 span{background:linear-gradient(90deg,var(--blue),#c0a2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.1rem;max-width:590px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;background:linear-gradient(100deg,#4cb9ff,#9075ff);color:#071024}
+.btn.secondary{background:#ffffff0d;color:var(--text);border:1px solid var(--line)}
+.hero-card{padding:26px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#19254a,#11172f);box-shadow:0 24px 70px #0005}
+.orbit{height:190px;display:grid;place-items:center;position:relative}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #6daeff66;border-radius:50%;width:180px;height:110px;transform:rotate(-25deg)}
+.orbit:after{transform:rotate(35deg);border-color:#a58aff77}
+.core{width:92px;height:92px;border-radius:28px;background:linear-gradient(135deg,#52c5ff,#8c68ff);display:grid;place-items:center;font-size:2rem;font-weight:900;box-shadow:0 0 55px #7c75ff88;z-index:1}
+.hero-card p{color:var(--muted);text-align:center;margin:0}
+section{padding:42px 0}.section-head{text-align:center;margin-bottom:25px}.section-head h2{font-size:2rem;margin:0 0 6px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,var(--panel),#10162c);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card .emoji{font-size:1.8rem}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+label{display:block;font-weight:700;margin:12px 0 6px}input,textarea,select{width:100%;border:1px solid var(--line);background:#090f25;color:var(--text);padding:12px;border-radius:10px;font:inherit}
+textarea{min-height:90px;resize:vertical}.result{margin-top:12px;padding:13px;background:#090f25;border:1px solid var(--line);border-radius:10px;color:#dce5ff;min-height:48px;white-space:pre-wrap}
+.poster-preview{background:linear-gradient(145deg,#173c68,#633d9d);border-radius:15px;min-height:280px;padding:24px;display:flex;flex-direction:column;justify-content:center;text-align:center;overflow:hidden}
+.poster-preview small{letter-spacing:3px}.poster-preview strong{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.1;margin:14px 0;overflow-wrap:anywhere}.poster-preview span{color:#e1e7ff}
+footer{margin-top:35px;padding:28px 0;border-top:1px solid var(--line);color:var(--muted);text-align:center}
+.note{font-size:.82rem;color:var(--muted);margin-top:10px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-card{max-width:480px;width:100%;margin:auto}.grid{grid-template-columns:1fr}.tools{grid-template-columns:1fr}.links{gap:12px;font-size:.82rem}.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.brand{font-size:1.08rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4Z"/><path d="m8 13 2.5 2.5L16 10"/></svg></span> SKILL AI</a>
+<nav class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#tools">Tools</a><a href="#about">About</a></nav>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+<div><span class="eyebrow">✨ Create something amazing</span><h1>Think Smart.<br><span>Create More.</span></h1>
+<p class="lead">Welcome to SKILL AI — a simple creative space for ideas, captions and posters. Learn, experiment and bring your ideas to life.</p>
+<div class="actions"><a class="btn" href="#tools">Explore Tools →</a><a class="btn secondary" href="#services">Our Services</a></div></div>
+<div class="hero-card"><div class="orbit"><div class="core">AI</div></div><p>Learn · Create · Build your future</p></div>
+</div>
+<section id="services"><div class="wrap"><div class="section-head"><h2>What We Offer</h2><p>Creative services to help turn ideas into projects.</p></div>
+<div class="grid">
+<article class="card"><div class="emoji">🎨</div><h3>Poster Design</h3><p>Make simple promotional and social media poster concepts.</p></article>
+<article class="card"><div class="emoji">▶️</div><h3>Thumbnail Ideas</h3><p>Plan clear, eye-catching thumbnail concepts for videos.</p></article>
+<article class="card"><div class="emoji">✍️</div><h3>Content Ideas</h3><p>Get inspiration for captions, titles and creative writing.</p></article>
+</div></div></section>
+<section id="tools"><div class="wrap"><div class="section-head"><h2>Try Our Free Tools</h2><p>Simple tools that run right in your browser.</p></div>
+<div class="tools">
+<div class="card"><div class="emoji">💡</div><h3>Caption & Idea Helper</h3><label for="topic">What is your topic?</label><input id="topic" placeholder="e.g. my new art, school project, gaming">
+<label for="style">Choose a style</label><select id="style"><option value="creative">Creative</option><option value="inspiring">Inspirational</option><option value="simple">Simple</option></select>
+<button class="btn" style="margin-top:14px" onclick="makeCaption()">Generate ideas</button><div class="result" id="captionResult">Your ideas will appear here.</div><p class="note">This is a template-based helper, not a connected AI service.</p></div>
+<div class="card"><div class="emoji">🖼️</div><h3>Simple Poster Maker</h3><label for="posterTitle">Poster heading</label><input id="posterTitle" maxlength="55" placeholder="Your big idea">
+<label for="posterSub">Short message</label><input id="posterSub" maxlength="90" placeholder="Add a short description">
+<label for="posterColor">Background theme</label><select id="posterColor"><option value="blue">Ocean blue</option><option value="purple">Purple glow</option><option value="sunset">Sunset</option></select>
+<div class="poster-preview" id="posterPreview"><small>SKILL AI PRESENTS</small><strong id="previewTitle">YOUR BIG IDEA</strong><span id="previewSub">Add a short description</span></div>
+<button class="btn" style="margin-top:14px" onclick="downloadPoster()">Download poster PNG</button><p class="note">Your poster is created on your device; no account is needed.</p></div>
+</div></div></section>
+<section id="about"><div class="wrap"><div class="section-head"><h2>About SKILL AI</h2><p>A beginner-friendly creative project made to explore digital skills.</p></div><div class="card" style="text-align:center"><p>Our goal is to make creativity and learning feel simple. Explore the tools, try new ideas and keep building your skills.</p><p><strong>SKILL AI — Learn. Create. Build your future.</strong></p></div></div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> SKILL AI. Made for learning and creativity.</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function makeCaption(){const topic=document.getElementById('topic').value.trim()||'my new idea';const style=document.getElementById('style').value;let lines;
+if(style==='inspiring')lines=[`Small steps, big dreams — ${topic}!`,`Keep learning, keep growing. Today: ${topic}.`,`Believe in your ideas and make ${topic} happen!`];
+else if(style==='simple')lines=[`A little update about ${topic}.`,`Sharing my latest idea: ${topic}.`,`New day, new idea — ${topic}.`];
+else lines=[`A fresh idea is here: ${topic} ✨`,`Creating something new with ${topic}!`,`Think it. Create it. Share ${topic}.`];
+document.getElementById('captionResult').textContent=lines.join('\\n\\n');}
+const title=document.getElementById('posterTitle'),sub=document.getElementById('posterSub'),theme=document.getElementById('posterColor'),preview=document.getElementById('posterPreview');
+function updatePoster(){document.getElementById('previewTitle').textContent=title.value||'YOUR BIG IDEA';document.getElementById('previewSub').textContent=sub.value||'Add a short description';const bg={blue:'linear-gradient(145deg,#173c68,#236e9c)',purple:'linear-gradient(145deg,#38236e,#8a4ca8)',sunset:'linear-gradient(145deg,#9a3f55,#e18a48)'};preview.style.background=bg[theme.value];}
+[title,sub,theme].forEach(el=>el.addEventListener('input',updatePoster));
+function downloadPoster(){const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1080;const ctx=canvas.getContext('2d');const colors={blue:['#173c68','#236e9c'],purple:['#38236e','#8a4ca8'],sunset:['#9a3f55','#e18a48']}[theme.value];const grad=ctx.createLinearGradient(0,0,1080,1080);grad.addColorStop(0,colors[0]);grad.addColorStop(1,colors[1]);ctx.fillStyle=grad;ctx.fillRect(0,0,1080,1080);ctx.textAlign='center';ctx.fillStyle='#e7eaff';ctx.font='bold 34px Arial';ctx.fillText('SKILL AI PRESENTS',540,300);ctx.fillStyle='#ffffff';let heading=title.value||'YOUR BIG IDEA';let size=heading.length>24?62:82;ctx.font=`bold ${size}px Arial`;const words=heading.split(' ');let lines=[],line='';for(const word of words){let test=line?line+' '+word:word;if(ctx.measureText(test).width>900&&line){lines.push(line);line=word}else line=test}if(line)lines.push(line);lines.slice(0,3).forEach((l,i)=>ctx.fillText(l,540,480+i*95));ctx.fillStyle='#e7eaff';ctx.font='38px Arial';const message=sub.value||'Add a short description';const msgWords=message.split(' ');let msgLines=[],msgLine='';for(const word of msgWords){let test=msgLine?msgLine+' '+word:word;if(ctx.measureText(test).width>850&&msgLine){msgLines.push(msgLine);msgLine=word}else msgLine=test}if(msgLine)msgLines.push(msgLine);msgLines.slice(0,3).forEach((l,i)=>ctx.fillText(l,540,800+i*55));ctx.font='bold 30px Arial';ctx.fillText('Learn • Create • Build',540,990);const a=document.createElement('a');a.download='skill-ai-poster.png';a.href=canvas.toDataURL('image/png');a.click();}
+updatePoster();
+</script>
+</body></html>
